@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Booking Form</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+        
+        form {
+            background-color: white;
+            padding: 20px;
+            width: 400px;
+            margin: 50px auto;
+        }
+        
+        h2 {
+            color: darkblue;
+            text-align: center;
+        }
+        
+        label {
+            color: black;
+            display: block;
+            margin-top: 10px;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid gray;
+        }
+        
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border: none;
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body>
+
+    <form>
+        <h2>Hostel Booking Form</h2>
+        
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name">
+        
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+        
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter phone number">
+        
+        <label>Check-in Date:</label>
+        <input type="date">
+        
+        <label>Check-out Date:</label>
+        <input type="date">
+        
+        <label>Room Type:</label>
+        <select>
+            <option>Select Room</option>
+            <option>Single Bed</option>
+            <option>Double Bed</option>
+        </select>
+                
+        <label>Special Requests:</label>
+        <textarea rows="4" placeholder="Any special requirements"></textarea>
+        
+        <button type="submit">Book Now</button>
+    </form>
+
+</body>
+</html>
